@@ -21,7 +21,7 @@ Other scripts in `package.json`: `build` (`vite build`), `start`, `preview`, `li
 ## Endpoints
 
 - MCP: `ALL /mcp` (Streamable HTTP), `GET /mcp/sse` and `POST /mcp/messages` (SSE). MCP requests need the Bearer token from `MCP_AUTH_KEY`.
-- App API: `GET /api/health`, `GET /api/status`, `GET /api/catalog`, `GET|POST /api/sessions`, `GET /api/sessions/:id/messages`, `GET /api/logs`, `POST /api/inspector/rpc`, `GET /api/download/stdio-server`.
+- App API: `GET /api/health`, `GET /api/status`, `GET /api/catalog`, `GET|POST /api/sessions`, `GET /api/sessions/:id/messages`, `DELETE /api/sessions/:id/messages`, `DELETE /api/sessions/:id`, `GET /api/logs`, `POST /api/inspector/rpc`, `GET /api/download/stdio-server`.
 
 ## MCP tools
 
